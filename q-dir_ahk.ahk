@@ -202,7 +202,7 @@ return
             WinActivate, ahk_exe scrcpy.exe
         }
     } else {
-        Run, D:\github\dotfiles\scripts\o13.vbs
+        Run, D:\github\dotfiles\scripts\o13.cmd
     }
 return
 
